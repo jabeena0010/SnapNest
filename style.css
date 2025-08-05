@@ -1,0 +1,84 @@
+
+body{
+    width: 100vw;
+    height: 100vh;
+    /* background-color: rgb(240, 240, 113); */
+}
+/* land */
+.logo{
+    width: 100%;
+    height: 600px;
+}
+.sign-up{
+    background-color:#f9f871;
+}
+/* story=circle */
+.story{
+    height: 80px;
+    width: 80px;
+    border: 3px solid white;
+    border-radius: 50px;
+}
+/* prof is the profile image */
+.prof{
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+}
+
+.stories{
+    width: 100%;
+    height: 112px;
+    display: flex;
+    background-color: #f9f871;
+    box-shadow: 5px 5px 5px wheat;
+}
+.center{
+    margin-left: auto;
+    margin-right: auto;
+}
+.post{
+    width: 95%;
+    height: 850px;
+}
+.steeve_pro{
+    height: 60px;
+    width: 60px;
+    border-radius: 30px;
+    border: 5px solid #f9f871;
+}
+.steeve_pro>img{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+}
+
+.size{
+    width: 100%;
+    height: 500px;
+}
+
+.fixed{
+    width: 50px;
+    height: 500px;
+    border: 2px solid black;
+}
+
+/* user profile */
+.user_pro{
+   
+    height: 80px;
+    width: 80px;
+    border: 3px solid #f9f871;
+    border-radius: 50px;
+}
+
+.highlight{
+    display: flex;
+}
+
+
+.con{
+    width: 100%;
+    height: 300px;
+}
